@@ -1,0 +1,217 @@
+{
+    "categories": [
+        {
+            "id": "cspm",
+            "name": "CSPM Executive Dashboard",
+            "short": "CSPM",
+            "widgets": [
+                {
+                    "id": "cloud-accounts",
+                    "kind": "donut",
+                    "name": "Cloud Accounts",
+                    "segments": [
+                        {
+                            "color": "#4f6df5",
+                            "label": "Connected",
+                            "value": 2
+                        },
+                        {
+                            "color": "#dbe4fb",
+                            "label": "Not Connected",
+                            "value": 2
+                        }
+                    ],
+                    "text": "Connected cloud accounts are scanned continuously for misconfigurations, exposed resources and policy drift.",
+                    "total": 4,
+                    "totalLabel": "Total",
+                    "visible": true
+                },
+                {
+                    "id": "cloud-account-risk",
+                    "kind": "donut",
+                    "name": "Cloud Account Risk Assessment",
+                    "segments": [
+                        {
+                            "color": "#c0392b",
+                            "label": "Failed",
+                            "value": 1689
+                        },
+                        {
+                            "color": "#f1c40f",
+                            "label": "Warning",
+                            "value": 681
+                        },
+                        {
+                            "color": "#c9ced6",
+                            "label": "Not available",
+                            "value": 36
+                        },
+                        {
+                            "color": "#1d9e62",
+                            "label": "Passed",
+                            "value": 7253
+                        }
+                    ],
+                    "text": "Every connected account is checked against CIS benchmarks. Failed checks need attention first, warnings can wait.",
+                    "total": 9659,
+                    "totalLabel": "Total",
+                    "visible": true
+                }
+            ]
+        },
+        {
+            "id": "cwpp",
+            "name": "CWPP Dashboard",
+            "short": "CWPP",
+            "widgets": [
+                {
+                    "id": "namespace-alerts",
+                    "kind": "empty",
+                    "name": "Top 5 Namespace Specific Alerts",
+                    "text": "Runtime alerts grouped by Kubernetes namespace, so the noisiest namespace is easy to spot and fix first.",
+                    "visible": true
+                },
+                {
+                    "id": "workload-alerts",
+                    "kind": "empty",
+                    "name": "Workload Alerts",
+                    "text": "Suspicious process, network and file activity detected inside running workloads across all clusters.",
+                    "visible": true
+                }
+            ]
+        },
+        {
+            "id": "registry",
+            "name": "Registry Scan",
+            "short": "Image",
+            "widgets": [
+                {
+                    "id": "image-risk",
+                    "kind": "bar",
+                    "name": "Image Risk Assessment",
+                    "segments": [
+                        {
+                            "color": "#8e1f1f",
+                            "label": "Critical",
+                            "value": 9
+                        },
+                        {
+                            "color": "#e05252",
+                            "label": "High",
+                            "value": 150
+                        },
+                        {
+                            "color": "#f2994a",
+                            "label": "Medium",
+                            "value": 640
+                        },
+                        {
+                            "color": "#f2c94c",
+                            "label": "Low",
+                            "value": 671
+                        }
+                    ],
+                    "text": "Container images scanned for known CVEs. Critical and high vulnerabilities should be patched before deploy.",
+                    "total": 1470,
+                    "totalLabel": "Total Vulnerabilities",
+                    "visible": true
+                },
+                {
+                    "id": "image-security",
+                    "kind": "bar",
+                    "name": "Image Security Issues",
+                    "segments": [
+                        {
+                            "color": "#8e1f1f",
+                            "label": "Critical",
+                            "value": 2
+                        },
+                        {
+                            "color": "#e05252",
+                            "label": "High",
+                            "value": 2
+                        },
+                        {
+                            "color": "#f2994a",
+                            "label": "Medium",
+                            "value": 5
+                        },
+                        {
+                            "color": "#f2c94c",
+                            "label": "Low",
+                            "value": 3
+                        }
+                    ],
+                    "text": "Images with fixable security issues, grouped by severity so teams can prioritise the riskiest images.",
+                    "total": 12,
+                    "totalLabel": "Total Images",
+                    "visible": true
+                }
+            ]
+        },
+        {
+            "id": "ticket",
+            "name": "Ticket Dashboard",
+            "short": "Ticket",
+            "widgets": [
+                {
+                    "id": "open-tickets",
+                    "kind": "donut",
+                    "name": "Open Security Tickets",
+                    "segments": [
+                        {
+                            "color": "#c0392b",
+                            "label": "Critical",
+                            "value": 14
+                        },
+                        {
+                            "color": "#f2994a",
+                            "label": "High",
+                            "value": 38
+                        },
+                        {
+                            "color": "#4f6df5",
+                            "label": "In Progress",
+                            "value": 46
+                        },
+                        {
+                            "color": "#1d9e62",
+                            "label": "Resolved",
+                            "value": 30
+                        }
+                    ],
+                    "text": "Findings converted into tickets for the owning teams. Ageing tickets are escalated automatically every week.",
+                    "total": 128,
+                    "totalLabel": "Total",
+                    "visible": true
+                },
+                {
+                    "id": "sla-breaches",
+                    "kind": "bar",
+                    "name": "SLA Breaches This Week",
+                    "segments": [
+                        {
+                            "color": "#8e1f1f",
+                            "label": "Critical",
+                            "value": 3
+                        },
+                        {
+                            "color": "#e05252",
+                            "label": "High",
+                            "value": 8
+                        },
+                        {
+                            "color": "#f2c94c",
+                            "label": "Medium",
+                            "value": 12
+                        }
+                    ],
+                    "text": "Tickets that crossed their fix-by deadline. Critical findings carry a seven day SLA from detection.",
+                    "total": 23,
+                    "totalLabel": "Total Breaches",
+                    "visible": true
+                }
+            ]
+        }
+    ]
+}
